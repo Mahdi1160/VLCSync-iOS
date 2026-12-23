@@ -1,0 +1,8 @@
+VLCSync-iOS
+Copyright 2026 Mahdi1160
+
+The Syncplay protocol handling and synchronisation rules are re-implemented in
+Objective-C from Syncplay (https://github.com/Syncplay/syncplay), which is
+licensed under the Apache License, Version 2.0.
+
+This project is not affiliated with or endorsed by Syncplay or VideoLAN.
