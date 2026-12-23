@@ -1,6 +1,6 @@
 # VLCSync-iOS
 
-A small [Syncplay](https://github.com/syncplay/syncplay) client for VLC on iOS. It is a dylib injected into VLC, so you can watch in sync with friends who use Syncplay on a computer. No jailbreak is required.
+A small [Syncplay](https://github.com/syncplay/syncplay) client for [VLC on iOS](https://github.com/videolan/vlc-ios). It is a dylib injected into [VLC](https://github.com/videolan/vlc), so you can watch in sync with friends who use Syncplay on a computer. No jailbreak is required.
 
 ## Features
 
