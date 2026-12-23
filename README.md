@@ -23,8 +23,6 @@ Not supported: shared playlists and operator passwords for managed rooms.
 | VLC | Written for the 3.7 series |
 | Tested on | iPhone 7 Plus, iOS 15.8.8, TrollFools |
 
-Features added in the latest version may not have been tested on a device yet. Reports are welcome.
-
 ## Installation
 
 1. Download `VLCSync-x.y.z.dylib` from the Releases page, or build it yourself.
