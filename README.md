@@ -25,7 +25,7 @@ Not supported: shared playlists and operator passwords for managed rooms.
 
 ## Installation
 
-1. Download `VLCSync-x.y.z.dylib` from the Releases page, or build it yourself.
+1. Download `VLCSync-x.y.z.dylib` from the [Releases](https://github.com/Mahdi1160/VLCSync-iOS/releases) page, or build it yourself.
 2. In [TrollFools](https://github.com/Lessica/TrollFools), select VLC and inject the dylib.
 3. Force-close VLC and open it again.
 
